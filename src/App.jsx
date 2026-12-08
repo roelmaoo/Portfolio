@@ -1574,7 +1574,6 @@ function Home() {
 
             {/* Oversized email heading */}
             <a
-              href="mailto:roeldocto8@gmail.com"
               className="group mt-12 block w-fit max-w-full"
             >
               <span className="block text-[clamp(2.8rem,10vw,9rem)] font-black leading-[0.85] tracking-[-0.075em] text-black/40 transition-colors duration-300 group-hover:text-black/60">
